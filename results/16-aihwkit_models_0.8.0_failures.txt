@@ -1,0 +1,12 @@
+ReRamWan2022NoiseModel N=128 t=31536000 comp=False: ArgumentError: t_inference should be one of `[1.0, 86400.0, 172800.0]`
+ReRamWan2022NoiseModel N=128 t=31536000 comp=True: ArgumentError: t_inference should be one of `[1.0, 86400.0, 172800.0]`
+ReRamWan2022NoiseModel N=128 t=3600 comp=False: ArgumentError: t_inference should be one of `[1.0, 86400.0, 172800.0]`
+ReRamWan2022NoiseModel N=128 t=3600 comp=True: ArgumentError: t_inference should be one of `[1.0, 86400.0, 172800.0]`
+ReRamWan2022NoiseModel N=32 t=31536000 comp=False: ArgumentError: t_inference should be one of `[1.0, 86400.0, 172800.0]`
+ReRamWan2022NoiseModel N=32 t=31536000 comp=True: ArgumentError: t_inference should be one of `[1.0, 86400.0, 172800.0]`
+ReRamWan2022NoiseModel N=32 t=3600 comp=False: ArgumentError: t_inference should be one of `[1.0, 86400.0, 172800.0]`
+ReRamWan2022NoiseModel N=32 t=3600 comp=True: ArgumentError: t_inference should be one of `[1.0, 86400.0, 172800.0]`
+ReRamWan2022NoiseModel N=64 t=31536000 comp=False: ArgumentError: t_inference should be one of `[1.0, 86400.0, 172800.0]`
+ReRamWan2022NoiseModel N=64 t=31536000 comp=True: ArgumentError: t_inference should be one of `[1.0, 86400.0, 172800.0]`
+ReRamWan2022NoiseModel N=64 t=3600 comp=False: ArgumentError: t_inference should be one of `[1.0, 86400.0, 172800.0]`
+ReRamWan2022NoiseModel N=64 t=3600 comp=True: ArgumentError: t_inference should be one of `[1.0, 86400.0, 172800.0]`
