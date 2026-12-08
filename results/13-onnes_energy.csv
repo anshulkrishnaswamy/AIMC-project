@@ -1,0 +1,11 @@
+case,inference_rate,energy_per_inference_nJ,average_power_nW,assumed_MCU_sleep_power_nW
+MCU: feature extraction only,1 Hz,69.12,69.12,2000.0
+MCU: feature extraction only,0.01667 Hz,69.12,1.152,2000.0
+MCU: features + logistic regression (64 MAC),1 Hz,71.04,71.04,2000.0
+MCU: features + logistic regression (64 MAC),0.01667 Hz,71.04,1.184,2000.0
+MCU: features + MLP (640 MAC),1 Hz,88.32,88.32,2000.0
+MCU: features + MLP (640 MAC),0.01667 Hz,88.32,1.472,2000.0
+Analog crossbar MLP + digital features + ADC/DAC,1 Hz,70.928,70.928,2000.0
+Analog crossbar MLP + digital features + ADC/DAC,0.01667 Hz,70.928,1.1821333333333333,2000.0
+
+ASSUMPTIONS,E_MAC_MCU=3e-11,E_MAC_analog=2e-13,E_conv=2e-11,feature_ops=2304,MACs mlp=640 lr=64
