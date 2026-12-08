@@ -1,0 +1,7 @@
+# Optional: needed only for aihwkit_sweep.py and aimc/aihwkit_backend.py
+# Verified combination (Python 3.10, Linux x86_64, CPU): aihwkit 0.9.2 wheel + torch 2.14.1 (CPU) + numpy<2 + scipy.
+# aihwkit 1.x is source-only on PyPI and was NOT built or tested here.
+torch --index-url https://download.pytorch.org/whl/cpu
+numpy<2
+scipy
+aihwkit==0.9.2
