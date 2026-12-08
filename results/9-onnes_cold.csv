@@ -1,0 +1,49 @@
+effect,case,setting,"value (rel MVM error, or accuracy)"
+copper wire,T=300K RRR=10,Ron=100,0.017103545842307423
+copper wire,T=300K RRR=10,Ron=1000.0,0.0017347656166353514
+copper wire,T=300K RRR=10,Ron=10000.0,0.00017372451954387417
+copper wire,T=77K RRR=10,Ron=100,0.003384638356047469
+copper wire,T=77K RRR=10,Ron=1000.0,0.0003394090040902207
+copper wire,T=77K RRR=10,Ron=10000.0,3.39503812232717e-05
+copper wire,T=77K RRR=100,Ron=100,0.0020351609626666906
+copper wire,T=77K RRR=100,Ron=1000.0,0.00020385744695432308
+copper wire,T=77K RRR=100,Ron=10000.0,2.038916460857469e-05
+copper wire,T=4K RRR=100,Ron=100,0.00016954633021587257
+copper wire,T=4K RRR=100,Ron=1000.0,1.695699852473261e-05
+copper wire,T=4K RRR=100,Ron=10000.0,1.6957235141214487e-06
+device Ea (assumed),Ea0=0 meV spread=0.0,no gain fix,8.161223974496426e-11
+device Ea (assumed),Ea0=0 meV spread=0.0,global gain fix,6.614853790493607e-11
+device Ea (assumed),Ea0=0 meV spread=0.1,no gain fix,7.710802458779124e-11
+device Ea (assumed),Ea0=0 meV spread=0.1,global gain fix,6.390537285481158e-11
+device Ea (assumed),Ea0=0 meV spread=0.3,no gain fix,8.209827372375505e-11
+device Ea (assumed),Ea0=0 meV spread=0.3,global gain fix,6.727583930206162e-11
+device Ea (assumed),Ea0=2 meV spread=0.0,no gain fix,0.20073383512096007
+device Ea (assumed),Ea0=2 meV spread=0.0,global gain fix,1.1056384379019352e-10
+device Ea (assumed),Ea0=2 meV spread=0.1,no gain fix,0.2005170442481658
+device Ea (assumed),Ea0=2 meV spread=0.1,global gain fix,0.023148955593518348
+device Ea (assumed),Ea0=2 meV spread=0.3,no gain fix,0.2089948697667095
+device Ea (assumed),Ea0=2 meV spread=0.3,global gain fix,0.06734725566965923
+device Ea (assumed),Ea0=5 meV spread=0.0,no gain fix,0.4288784189544039
+device Ea (assumed),Ea0=5 meV spread=0.0,global gain fix,1.1156882122622872e-10
+device Ea (assumed),Ea0=5 meV spread=0.1,no gain fix,0.4285397743659037
+device Ea (assumed),Ea0=5 meV spread=0.1,global gain fix,0.05734572419776088
+device Ea (assumed),Ea0=5 meV spread=0.3,no gain fix,0.4369700706424517
+device Ea (assumed),Ea0=5 meV spread=0.3,global gain fix,0.17473130827942446
+device Ea (assumed),Ea0=10 meV spread=0.0,no gain fix,0.6738201396660488
+device Ea (assumed),Ea0=10 meV spread=0.0,global gain fix,1.0985801325210381e-10
+device Ea (assumed),Ea0=10 meV spread=0.1,no gain fix,0.6739582288821984
+device Ea (assumed),Ea0=10 meV spread=0.1,global gain fix,0.11493117314259618
+device Ea (assumed),Ea0=10 meV spread=0.3,no gain fix,0.6688445018047551
+device Ea (assumed),Ea0=10 meV spread=0.3,global gain fix,0.33653369457793586
+device Ea (assumed),Ea0=30 meV spread=0.0,no gain fix,0.9652966478450844
+device Ea (assumed),Ea0=30 meV spread=0.0,global gain fix,1.1022029531133722e-10
+device Ea (assumed),Ea0=30 meV spread=0.1,no gain fix,0.9637032923949487
+device Ea (assumed),Ea0=30 meV spread=0.1,global gain fix,0.32663873725280596
+device Ea (assumed),Ea0=30 meV spread=0.3,no gain fix,0.9467521687957834
+device Ea (assumed),Ea0=30 meV spread=0.3,global gain fix,0.7955316755184757
+"anomaly acc, thermal read noise",plain-trained MLP T=300K,prog=0.05,0.983
+"anomaly acc, thermal read noise",plain-trained MLP T=77K,prog=0.05,0.983
+"anomaly acc, thermal read noise",plain-trained MLP T=4K,prog=0.05,0.983
+"anomaly acc, thermal read noise",noise-aware MLP (sigma_train=0.10 of max|W|) T=300K,prog=0.05,0.98375
+"anomaly acc, thermal read noise",noise-aware MLP (sigma_train=0.10 of max|W|) T=77K,prog=0.05,0.98425
+"anomaly acc, thermal read noise",noise-aware MLP (sigma_train=0.10 of max|W|) T=4K,prog=0.05,0.98475
