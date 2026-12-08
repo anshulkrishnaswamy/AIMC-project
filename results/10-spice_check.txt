@@ -1,0 +1,7 @@
+4x4 crossbar, rseg=2 ohm, devices 1k-100k ohm, seeded.
+ideal column currents (A): [1.21975485e-04 9.55831012e-05 4.17434703e-05 6.44593502e-05]
+aimc.wire nodal solver (A): [1.21775030e-04 9.54718266e-05 4.17060410e-05 6.43770530e-05]
+ahkab circuit simulator (A): [1.21775030e-04 9.54718266e-05 4.17060410e-05 6.43770530e-05]
+max relative difference solver vs ahkab: 1.053e-15
+IR-drop effect vs ideal: [0.0016434  0.00116417 0.00089665 0.00127673]
+ngspice was not available; netlists/crossbar_4x4.cir is the same circuit in ngspice syntax and was NOT run.

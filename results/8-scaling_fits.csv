@@ -1,0 +1,43 @@
+dataset,model,n_points,R2_in_sample,RMSE_in_sample,AIC_lower_is_better,RMSE_holdout_last40pct,EXTRAPOLATED_prediction_at_x,extrapolated_x
+"IR drop error vs N (1 ohm/cell, Ron 1k, kappa<=0.13) [sim]",linear,5,0.9943,0.01584,-37.45,0.1727,1.183,256
+"IR drop error vs N (1 ohm/cell, Ron 1k, kappa<=0.13) [sim]",quadratic,5,0.9965,0.01248,-37.83,nan,1.411,256
+"IR drop error vs N (1 ohm/cell, Ron 1k, kappa<=0.13) [sim]",cubic,5,0.9999,0.002151,-53.42,nan,-1.48,256
+"IR drop error vs N (1 ohm/cell, Ron 1k, kappa<=0.13) [sim]",exponential,5,0.9493,0.04735,-26.50,28.92,6.254,256
+"IR drop error vs N (1 ohm/cell, Ron 1k, kappa<=0.13) [sim]",exp+floor,5,0.9964,0.01265,-37.70,nan,1.447,256
+"IR drop error vs N (1 ohm/cell, Ron 1k, kappa<=0.13) [sim]",power law,5,0.9960,0.01334,-39.17,0.0699,1.408,256
+"IR drop error vs N (1 ohm/cell, Ron 100, saturating) [sim]",linear,5,0.8583,0.1201,-17.19,0.6816,1.916,256
+"IR drop error vs N (1 ohm/cell, Ron 100, saturating) [sim]",quadratic,5,0.9999,0.002763,-52.92,nan,-0.9006,256
+"IR drop error vs N (1 ohm/cell, Ron 100, saturating) [sim]",cubic,5,1.0000,0.001406,-57.67,nan,-1.46,256
+"IR drop error vs N (1 ohm/cell, Ron 100, saturating) [sim]",exponential,5,0.7404,0.1626,-14.17,39.56,3.464,256
+"IR drop error vs N (1 ohm/cell, Ron 100, saturating) [sim]",exp+floor,5,0.8582,0.1201,-15.19,nan,1.916,256
+"IR drop error vs N (1 ohm/cell, Ron 100, saturating) [sim]",power law,5,0.9324,0.08296,-20.89,0.6568,1.527,256
+"Crossbar digital-noise error vs N (4 bit, prog .02, read .05) [sim, assumed noise]",linear,5,0.7620,0.006281,-46.70,0.03082,0.172,512
+"Crossbar digital-noise error vs N (4 bit, prog .02, read .05) [sim, assumed noise]",quadratic,5,0.9044,0.00398,-49.26,nan,0.05802,512
+"Crossbar digital-noise error vs N (4 bit, prog .02, read .05) [sim, assumed noise]",cubic,5,0.9143,0.003769,-47.81,nan,0.3591,512
+"Crossbar digital-noise error vs N (4 bit, prog .02, read .05) [sim, assumed noise]",exponential,5,0.7402,0.006563,-46.26,0.04594,0.1798,512
+"Crossbar digital-noise error vs N (4 bit, prog .02, read .05) [sim, assumed noise]",exp+floor,5,0.7620,0.006282,-44.70,nan,0.172,512
+"Crossbar digital-noise error vs N (4 bit, prog .02, read .05) [sim, assumed noise]",power law,5,0.9227,0.00358,-52.32,0.002601,0.1472,512
+"JJ-loop error vs loops K (p_flip=0, quantisation only) [abstract model]",linear,9,0.5981,0.1706,-27.83,0.5397,-0.5511,12
+"JJ-loop error vs loops K (p_flip=0, quantisation only) [abstract model]",quadratic,9,0.9183,0.0769,-40.17,0.7525,1.144,12
+"JJ-loop error vs loops K (p_flip=0, quantisation only) [abstract model]",cubic,9,0.9862,0.03158,-54.19,0.9314,-1.903,12
+"JJ-loop error vs loops K (p_flip=0, quantisation only) [abstract model]",exponential,9,0.9990,0.0087,-81.40,0.005556,4.389e-05,12
+"JJ-loop error vs loops K (p_flip=0, quantisation only) [abstract model]",exp+floor,9,0.9996,0.005501,-87.65,0.01486,0.01087,12
+"JJ-loop error vs loops K (p_flip=0, quantisation only) [abstract model]",power law,9,0.9891,0.02813,-60.27,0.02878,0.01405,12
+JJ-loop error vs loops K (p_flip=1e-3) [abstract model],linear,9,0.5683,0.1707,-27.82,0.5392,-0.4884,12
+JJ-loop error vs loops K (p_flip=1e-3) [abstract model],quadratic,9,0.9060,0.07966,-39.54,0.7624,1.193,12
+JJ-loop error vs loops K (p_flip=1e-3) [abstract model],cubic,9,0.9853,0.03146,-54.26,1.002,-1.988,12
+JJ-loop error vs loops K (p_flip=1e-3) [abstract model],exponential,9,0.9882,0.02819,-60.24,0.03946,8.628e-05,12
+JJ-loop error vs loops K (p_flip=1e-3) [abstract model],exp+floor,9,0.9998,0.003583,-95.37,0.005603,0.04469,12
+JJ-loop error vs loops K (p_flip=1e-3) [abstract model],power law,9,0.9959,0.01672,-69.64,0.004155,0.01917,12
+JJ-loop output pulses per line vs K [abstract model],linear,9,0.7187,1.815e+04,180.52,5.681e+04,1.259e+05,12
+JJ-loop output pulses per line vs K [abstract model],quadratic,9,0.9607,6787,164.81,4.115e+04,3.133e+05,12
+JJ-loop output pulses per line vs K [abstract model],cubic,9,0.9971,1854,143.45,2.638e+04,5.97e+05,12
+JJ-loop output pulses per line vs K [abstract model],exponential,9,0.9999,299.7,106.65,1.122e+04,1.822e+06,12
+JJ-loop output pulses per line vs K [abstract model],exp+floor,9,1.0000,90.3,87.06,6089,1.747e+06,12
+JJ-loop output pulses per line vs K [abstract model],power law,9,0.9971,1833,139.25,3.337e+04,7.47e+05,12
+"Tiled 1024x1024 layer error vs log2(tile size) [sim, assumed noise]",linear,7,0.9857,0.002084,-82.43,0.006181,0.1679,12
+"Tiled 1024x1024 layer error vs log2(tile size) [sim, assumed noise]",quadratic,7,0.9992,0.0005016,-100.37,0.0009051,0.1556,12
+"Tiled 1024x1024 layer error vs log2(tile size) [sim, assumed noise]",cubic,7,0.9993,0.0004481,-99.95,0.005512,0.152,12
+"Tiled 1024x1024 layer error vs log2(tile size) [sim, assumed noise]",exponential,7,0.9686,0.003088,-76.92,0.01065,0.1737,12
+"Tiled 1024x1024 layer error vs log2(tile size) [sim, assumed noise]",exp+floor,7,0.9857,0.002084,-80.43,0.006185,0.1679,12
+"Tiled 1024x1024 layer error vs log2(tile size) [sim, assumed noise]",power law,7,0.9966,0.00101,-92.57,0.00262,0.1624,12
