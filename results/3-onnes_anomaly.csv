@@ -1,0 +1,23 @@
+model,deployment,noise,accuracy_mean,accuracy_std
+plain-trained MLP,float digital,,0.98375,0.0
+plain-trained MLP,crossbar 4-bit read=0.02,prog=0.0,0.9835,0.0014577379737113285
+plain-trained MLP,crossbar 4-bit read=0.02,prog=0.02,0.98275,0.0012247448713915902
+plain-trained MLP,crossbar 4-bit read=0.02,prog=0.05,0.983,0.0025739075352467318
+plain-trained MLP,crossbar 4-bit read=0.02,prog=0.1,0.9792500000000001,0.00257390753524676
+plain-trained MLP,crossbar 4-bit read=0.02,prog=0.2,0.9385,0.032029283476219056
+plain-trained MLP,"AIHWKIT PCMLike (0.9.2/1.0.0 default, drift comp.)",t=1 s,0.985,0.0
+plain-trained MLP,"AIHWKIT PCMLike (0.9.2/1.0.0 default, drift comp.)",t=1 h,0.9875,0.0
+plain-trained MLP,"AIHWKIT PCMLike (0.9.2/1.0.0 default, drift comp.)",t=1 day,0.985,0.0
+plain-trained MLP,"AIHWKIT PCMLike (0.9.2/1.0.0 default, drift comp.)",t=1 year,0.985,0.0
+noise-aware MLP (sigma_train=0.10 of max|W|),float digital,,0.985,0.0
+noise-aware MLP (sigma_train=0.10 of max|W|),crossbar 4-bit read=0.02,prog=0.0,0.98375,0.000790569415042078
+noise-aware MLP (sigma_train=0.10 of max|W|),crossbar 4-bit read=0.02,prog=0.02,0.98425,0.0009999999999999788
+noise-aware MLP (sigma_train=0.10 of max|W|),crossbar 4-bit read=0.02,prog=0.05,0.98375,0.001581138830084156
+noise-aware MLP (sigma_train=0.10 of max|W|),crossbar 4-bit read=0.02,prog=0.1,0.9792500000000001,0.0036742346141747564
+noise-aware MLP (sigma_train=0.10 of max|W|),crossbar 4-bit read=0.02,prog=0.2,0.94725,0.04030663717057029
+noise-aware MLP (sigma_train=0.10 of max|W|),"AIHWKIT PCMLike (0.9.2/1.0.0 default, drift comp.)",t=1 s,0.985,0.0
+noise-aware MLP (sigma_train=0.10 of max|W|),"AIHWKIT PCMLike (0.9.2/1.0.0 default, drift comp.)",t=1 h,0.985,0.0
+noise-aware MLP (sigma_train=0.10 of max|W|),"AIHWKIT PCMLike (0.9.2/1.0.0 default, drift comp.)",t=1 day,0.985,0.0
+noise-aware MLP (sigma_train=0.10 of max|W|),"AIHWKIT PCMLike (0.9.2/1.0.0 default, drift comp.)",t=1 year,0.9875,0.0
+"tiny digital baseline: logistic regression (int8 weights, 64 MACs)",digital,,0.98375,0.0
+"threshold rule (any feature > 1 sd) as anomaly flag, binary only",digital,binary acc,0.825,0.0
