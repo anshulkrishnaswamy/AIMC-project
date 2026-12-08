@@ -1,0 +1,6 @@
+numpy
+scipy
+scikit-learn
+matplotlib
+
+ahkab  # only for experiments/spice_check.py; needs older numpy/scipy, use a separate env
