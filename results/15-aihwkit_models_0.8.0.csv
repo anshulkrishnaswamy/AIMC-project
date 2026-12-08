@@ -1,0 +1,73 @@
+aihwkit_version,noise_model,N,t_seconds,global_drift_compensation,out_noise,ir_drop,rel_mvm_error
+0.8.0,PCMLikeNoiseModel,32,1,True,0.01,0.0,0.12004
+0.8.0,PCMLikeNoiseModel,32,1,False,0.01,0.0,0.11998
+0.8.0,PCMLikeNoiseModel,32,3600,True,0.01,0.0,0.13592
+0.8.0,PCMLikeNoiseModel,32,3600,False,0.01,0.0,0.25845
+0.8.0,PCMLikeNoiseModel,32,86400,True,0.01,0.0,0.15416
+0.8.0,PCMLikeNoiseModel,32,86400,False,0.01,0.0,0.36029
+0.8.0,PCMLikeNoiseModel,32,31536000,True,0.01,0.0,0.19582
+0.8.0,PCMLikeNoiseModel,32,31536000,False,0.01,0.0,0.51719
+0.8.0,PCMLikeNoiseModel,64,1,True,0.01,0.0,0.11994
+0.8.0,PCMLikeNoiseModel,64,1,False,0.01,0.0,0.11994
+0.8.0,PCMLikeNoiseModel,64,3600,True,0.01,0.0,0.13565
+0.8.0,PCMLikeNoiseModel,64,3600,False,0.01,0.0,0.25784
+0.8.0,PCMLikeNoiseModel,64,86400,True,0.01,0.0,0.15341
+0.8.0,PCMLikeNoiseModel,64,86400,False,0.01,0.0,0.35939
+0.8.0,PCMLikeNoiseModel,64,31536000,True,0.01,0.0,0.19599
+0.8.0,PCMLikeNoiseModel,64,31536000,False,0.01,0.0,0.51620
+0.8.0,PCMLikeNoiseModel,128,1,True,0.01,0.0,0.13093
+0.8.0,PCMLikeNoiseModel,128,1,False,0.01,0.0,0.13083
+0.8.0,PCMLikeNoiseModel,128,3600,True,0.01,0.0,0.14799
+0.8.0,PCMLikeNoiseModel,128,3600,False,0.01,0.0,0.26133
+0.8.0,PCMLikeNoiseModel,128,86400,True,0.01,0.0,0.16726
+0.8.0,PCMLikeNoiseModel,128,86400,False,0.01,0.0,0.36180
+0.8.0,PCMLikeNoiseModel,128,31536000,True,0.01,0.0,0.21268
+0.8.0,PCMLikeNoiseModel,128,31536000,False,0.01,0.0,0.51763
+0.8.0,ReRamWan2022NoiseModel,32,1,True,0.01,0.0,0.24224
+0.8.0,ReRamWan2022NoiseModel,32,1,False,0.01,0.0,0.26844
+0.8.0,ReRamWan2022NoiseModel,32,86400,True,0.01,0.0,0.40777
+0.8.0,ReRamWan2022NoiseModel,32,86400,False,0.01,0.0,0.44303
+0.8.0,ReRamWan2022NoiseModel,64,1,True,0.01,0.0,0.25525
+0.8.0,ReRamWan2022NoiseModel,64,1,False,0.01,0.0,0.25976
+0.8.0,ReRamWan2022NoiseModel,64,86400,True,0.01,0.0,0.42254
+0.8.0,ReRamWan2022NoiseModel,64,86400,False,0.01,0.0,0.42974
+0.8.0,ReRamWan2022NoiseModel,128,1,True,0.01,0.0,0.28767
+0.8.0,ReRamWan2022NoiseModel,128,1,False,0.01,0.0,0.29949
+0.8.0,ReRamWan2022NoiseModel,128,86400,True,0.01,0.0,0.46510
+0.8.0,ReRamWan2022NoiseModel,128,86400,False,0.01,0.0,0.48560
+0.8.0,StateIndependentNoiseModel,32,1,True,0.01,0.0,0.16945
+0.8.0,StateIndependentNoiseModel,32,1,False,0.01,0.0,0.16874
+0.8.0,StateIndependentNoiseModel,32,3600,True,0.01,0.0,0.33032
+0.8.0,StateIndependentNoiseModel,32,3600,False,0.01,0.0,0.44334
+0.8.0,StateIndependentNoiseModel,32,86400,True,0.01,0.0,0.47368
+0.8.0,StateIndependentNoiseModel,32,86400,False,0.01,0.0,0.58106
+0.8.0,StateIndependentNoiseModel,32,31536000,True,0.01,0.0,0.75926
+0.8.0,StateIndependentNoiseModel,32,31536000,False,0.01,0.0,0.73927
+0.8.0,StateIndependentNoiseModel,64,1,True,0.01,0.0,0.16681
+0.8.0,StateIndependentNoiseModel,64,1,False,0.01,0.0,0.16638
+0.8.0,StateIndependentNoiseModel,64,3600,True,0.01,0.0,0.31472
+0.8.0,StateIndependentNoiseModel,64,3600,False,0.01,0.0,0.43860
+0.8.0,StateIndependentNoiseModel,64,86400,True,0.01,0.0,0.45287
+0.8.0,StateIndependentNoiseModel,64,86400,False,0.01,0.0,0.57740
+0.8.0,StateIndependentNoiseModel,64,31536000,True,0.01,0.0,0.73282
+0.8.0,StateIndependentNoiseModel,64,31536000,False,0.01,0.0,0.73702
+0.8.0,StateIndependentNoiseModel,128,1,True,0.01,0.0,0.17128
+0.8.0,StateIndependentNoiseModel,128,1,False,0.01,0.0,0.17089
+0.8.0,StateIndependentNoiseModel,128,3600,True,0.01,0.0,0.31191
+0.8.0,StateIndependentNoiseModel,128,3600,False,0.01,0.0,0.43789
+0.8.0,StateIndependentNoiseModel,128,86400,True,0.01,0.0,0.44485
+0.8.0,StateIndependentNoiseModel,128,86400,False,0.01,0.0,0.57643
+0.8.0,StateIndependentNoiseModel,128,31536000,True,0.01,0.0,0.71461
+0.8.0,StateIndependentNoiseModel,128,31536000,False,0.01,0.0,0.73631
+0.8.0,"IDEAL_DEVICE (ir_drop test, no device noise)",32,1,True,0.0,0.0,0.00000
+0.8.0,"IDEAL_DEVICE (ir_drop test, no device noise)",64,1,True,0.0,0.0,0.00000
+0.8.0,"IDEAL_DEVICE (ir_drop test, no device noise)",128,1,True,0.0,0.0,0.00000
+0.8.0,"IDEAL_DEVICE (ir_drop test, no device noise)",256,1,True,0.0,0.0,0.00000
+0.8.0,"IDEAL_DEVICE (ir_drop test, no device noise)",32,1,True,0.0,0.5,0.00010
+0.8.0,"IDEAL_DEVICE (ir_drop test, no device noise)",64,1,True,0.0,0.5,0.00032
+0.8.0,"IDEAL_DEVICE (ir_drop test, no device noise)",128,1,True,0.0,0.5,0.00100
+0.8.0,"IDEAL_DEVICE (ir_drop test, no device noise)",256,1,True,0.0,0.5,0.00227
+0.8.0,"IDEAL_DEVICE (ir_drop test, no device noise)",32,1,True,0.0,1.0,0.00021
+0.8.0,"IDEAL_DEVICE (ir_drop test, no device noise)",64,1,True,0.0,1.0,0.00065
+0.8.0,"IDEAL_DEVICE (ir_drop test, no device noise)",128,1,True,0.0,1.0,0.00200
+0.8.0,"IDEAL_DEVICE (ir_drop test, no device noise)",256,1,True,0.0,1.0,0.00455
