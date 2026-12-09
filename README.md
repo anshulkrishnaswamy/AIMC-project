@@ -1,4 +1,4 @@
-# AIMC-project (private)
+# AIMC-project
 
 Analog in-memory compute (crossbar) simulation, built to be compared with PCB and cryo measurements later. See `ROADMAP.md`.
 
